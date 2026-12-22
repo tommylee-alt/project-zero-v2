@@ -1,0 +1,6 @@
+{
+  "name": "Project Zero",
+  "description": "Real-time 3D sci-fi first-person shooter with campaign missions, survival waves, six weapons, four playable armored heroes, and intelligent robotic enemies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
